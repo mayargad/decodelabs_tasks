@@ -1,0 +1,11 @@
+job_role,skills
+Data Scientist,python machine_learning sql statistics data_analysis numpy pandas
+ML Engineer,python machine_learning deep_learning tensorflow pytorch algorithms
+Backend Developer,python java sql apis databases docker git
+Frontend Developer,javascript react html css ui_ux nodejs
+DevOps Engineer,docker kubernetes aws cloud ci_cd linux git automation
+Data Analyst,sql excel data_analysis statistics visualization python tableau
+Cloud Architect,aws azure cloud docker kubernetes infrastructure automation
+Cybersecurity Engineer,networking security linux python ethical_hacking firewalls
+Mobile Developer,flutter dart java kotlin swift ios android
+AI Researcher,python deep_learning mathematics algorithms research pytorch tensorflow
